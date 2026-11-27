@@ -1,0 +1,15 @@
+{
+  "cart": [
+    {
+      "name": "Classic Piadina",
+      "price": 5.5,
+      "id": "8Cd5IZoSRAQ"
+    },
+    {
+      "name": "Classic Piadina",
+      "price": 5.5,
+      "id": "-gFjahXzodA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
