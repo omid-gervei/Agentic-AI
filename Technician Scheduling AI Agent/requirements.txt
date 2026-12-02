@@ -1,0 +1,15 @@
+# Core AI agent
+langchain-core>=0.3,<2
+langchain-ollama>=0.2,<2
+langgraph>=0.2,<2
+
+# Browser-based optional live inventory integration
+playwright>=1.48,<2
+
+# Web interface
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+pydantic>=2,<3
+
+# Load local environment configuration from .env if enabled by application code
+python-dotenv>=1,<2

@@ -1,0 +1,34 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Authenticated browser profiles / session data
+edge_automation_profile/
+**/edge_automation_profile/
+playwright/.auth/
+**/playwright/.auth/
+storage_state*.json
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local tools and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Internal itinerary workbooks and logs
+Itinerary_*.xlsx
+*.log
+
+# Note: public sample_itinerary.xlsx and docs/images/*.png are intentionally included.

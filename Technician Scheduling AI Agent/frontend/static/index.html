@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071a30" />
+  <title>Technician Scheduling AI Agent</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo"><strong class="brand-wordmark">VOYAGE AI</strong><small>TECHNICIAN SCHEDULING</small></div>
+    </div>
+    <button id="newChat" class="new-chat"><span>＋</span> New planning session</button>
+    <div class="sidebar-section-label">YOUR WORKSPACE</div>
+    <nav class="side-nav" aria-label="Main navigation">
+      <div class="nav-item active"><span class="nav-icon">◫</span> Voyage assistant <span class="nav-dot"></span></div>
+      <div class="nav-item muted"><span class="nav-icon">▦</span> Cabin intelligence <span class="soon">PRE-CHECK</span></div>
+      <div class="nav-item muted"><span class="nav-icon">⌖</span> Ship itineraries</div>
+    </nav>
+    <div class="sidebar-bottom"><div class="anchor-showcase" aria-hidden="true"><span class="anchor-symbol">⚓</span></div>
+      <div class="live-indicator"><span class="live-dot"></span> Availability API · When configured</div>
+      <div class="sidebar-disclaimer">Planning pre-check only.<br/>No cabin reservations are created.</div>
+      <div class="user-profile"><div class="avatar">TO</div><div><b>Technical Operations</b><small>Private local workspace</small></div></div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="breadcrumbs">Workspace <span>/</span> <strong>Voyage Assistant</strong></div><div class="top-actions"><span class="system-status"><i></i> AI-powered planning</span><span class="top-avatar">TO</span></div></header>
+    <div class="content">
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow"><span></span> TECHNICIAN VOYAGE PLANNING</span>
+          <h1>Welcome aboard<span class="headline-dot">.</span></h1>
+          <p>Smarter technician deployments start here. Find the right voyage, check crew cabin capacity, and plan with confidence.</p>
+          <div class="hero-tags"><span>✦ AI voyage assistant</span><span>⌖ Port-aware planning</span><span>▤ Live cabin pre-checks</span></div>
+        </div>
+        <div class="hero-scene" aria-hidden="true">
+          <div class="sun-disc"></div>
+          <svg class="ship-art" viewBox="0 0 550 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="hull" x1="0" y1="100" x2="0" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#cbdde9"/></linearGradient></defs>
+            <path d="M78 166h430l-40 39H127z" fill="#e7f2f7"/><path d="M86 165h418l-38 26H132z" fill="url(#hull)"/><path d="M130 165l13 19h320l24-19" stroke="#f5fafe" stroke-width="4"/>
+            <path d="M137 150h303v17H137z" fill="#f9fdff"/><path d="M160 120h254v30H160z" fill="#e4eff7"/><path d="M197 98h186v25H197z" fill="#f8fbff"/><path d="M231 77h120v22H231z" fill="#d9eaf5"/><path d="M270 42h37v37h-37z" fill="#ecf6fc"/><path d="M268 41h42v10h-42z" fill="#ed3345"/><path d="M277 24h23v17h-23z" fill="#f3f9fc"/>
+            <path d="M165 139h239M205 112h168M239 91h102" stroke="#b3cfdd" stroke-width="3"/>
+            <g fill="#30678c"><rect x="165" y="126" width="16" height="9" rx="2"/><rect x="190" y="126" width="16" height="9" rx="2"/><rect x="215" y="126" width="16" height="9" rx="2"/><rect x="240" y="126" width="16" height="9" rx="2"/><rect x="265" y="126" width="16" height="9" rx="2"/><rect x="290" y="126" width="16" height="9" rx="2"/><rect x="315" y="126" width="16" height="9" rx="2"/><rect x="340" y="126" width="16" height="9" rx="2"/><rect x="365" y="126" width="16" height="9" rx="2"/><rect x="390" y="126" width="16" height="9" rx="2"/></g>
+            <g fill="#7cb5d0"><rect x="211" y="104" width="18" height="8" rx="2"/><rect x="241" y="104" width="18" height="8" rx="2"/><rect x="271" y="104" width="18" height="8" rx="2"/><rect x="301" y="104" width="18" height="8" rx="2"/><rect x="331" y="104" width="18" height="8" rx="2"/></g>
+            <path d="M90 184h395l-24 22H120z" fill="#07558a"/><path d="M75 209c46-13 93 10 138 0s78-8 121 0 106-10 174 0" stroke="#a5ebf2" stroke-width="5" stroke-linecap="round"/><path d="M126 220c52-8 88 5 129 0 45-6 82 3 116 0 39-4 76-5 114 0" stroke="#83bdcf" stroke-width="4" stroke-linecap="round"/>
+            <path d="M289 24V12" stroke="white" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <div class="wave wave-one"></div><div class="wave wave-two"></div>
+          <div class="floating-chip"><span class="chip-check">✓</span> Voyage planning, simplified</div>
+        </div>
+      </section>
+      <div class="workspace-heading"><div><span class="section-kicker">YOUR AI COPILOT</span><h2>Plan your next mission</h2><p>Ask in plain English. Your assistant handles the itinerary and cabin lookups.</p></div><div class="secure-chip">♧ Read-only planning</div></div>
+      <div class="workspace-grid">
+        <section class="chat-panel">
+          <div class="panel-header"><div class="assistant-icon">✦</div><div><strong>Voyage Assistant</strong><small>Powered by your local Ollama agent</small></div><div class="online"><span></span> Ready</div></div>
+          <div id="chat" class="chat-scroll" aria-live="polite">
+            <div class="message assistant-message"><div class="message-avatar">✦</div><div class="message-content"><span class="message-byline">VOYAGE ASSISTANT</span><div class="bubble">Hello! I'm your technician planning assistant. Tell me which ship you're considering, when you'd like to travel, and how long your technicians need onboard.<br><br>I can find port-to-port options and check live cabin availability when you're ready.</div></div></div>
+          </div>
+          <div class="composer"><form id="chatForm"><textarea id="message" placeholder="Ask about ships, itineraries, or cabin availability…" rows="1" aria-label="Your message"></textarea><button type="submit" id="send" aria-label="Send message">➤</button></form><div class="composer-footnote">↵ Enter to send <span>·</span> Shift + Enter for a new line <span>·</span> No reservations are made</div></div>
+        </section>
+        <aside class="insight-panel"><div class="insight-title"><div><span class="section-kicker">LIVE INSIGHTS</span><h3>Mission overview</h3></div><span class="insight-symbol">◈</span></div><div id="insights"><div class="empty-state"><div class="empty-orbit">⌖</div><b>Awaiting your first mission</b><p>Your voyage options and live cabin results will appear here as you chat.</p></div></div><div class="insight-footer"><span class="info-dot">i</span> All cabin figures are provisional and require US team confirmation.</div></aside>
+      </div>
+      <footer class="site-footer"><span>Technician Scheduling AI Agent · Local demonstration</span><span>Made for smarter voyages <span class="red-heart">♥</span></span></footer>
+    </div>
+  </main>
+</div>
+<script src="/static/app.js" defer></script>
+</body>
+</html>
